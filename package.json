@@ -12,14 +12,15 @@
 		"build:bundle": "tsx scripts/build-bundle.ts"
 	},
 	"devDependencies": {
-		"@types/node": "^22.20.7",
+		"@types/node": "^26.6.11",
 		"ajv": "8.20.0",
 		"butterchurn": "3.0.0-beta.5",
 		"esbuild": "0.28.2",
 		"playwright-core": "1.65.1",
 		"sharp": "0.35.5",
 		"tsx": "^4.23.15",
-		"typescript": "6.0.3",
-		"vitest": "4.1.12"
+		"typescript": "7.0.2",
+		"vite": "^8.4.0",
+		"vitest": "5.1.2"
 	}
 }
