@@ -2,7 +2,9 @@
 	"name": "nomercy-visualizers",
 	"private": true,
 	"type": "module",
-	"workspaces": ["packages/*"],
+	"workspaces": [
+		"packages/*"
+	],
 	"scripts": {
 		"test": "vitest run",
 		"typecheck": "tsc --noEmit",
@@ -10,14 +12,14 @@
 		"build:bundle": "tsx scripts/build-bundle.ts"
 	},
 	"devDependencies": {
-		"@types/node": "^22.0.0",
+		"@types/node": "^22.20.7",
 		"ajv": "8.20.0",
 		"butterchurn": "3.0.0-beta.5",
 		"esbuild": "0.28.2",
-		"playwright-core": "1.62.0",
+		"playwright-core": "1.65.1",
 		"sharp": "0.35.5",
-		"tsx": "^4.19.0",
+		"tsx": "^4.23.15",
 		"typescript": "6.0.3",
-		"vitest": "4.1.11"
+		"vitest": "4.1.12"
 	}
 }
